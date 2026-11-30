@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T13:01:22.351Z",
-  "count": 27,
+  "updatedAt": "2026-11-30T13:15:58.671Z",
+  "count": 28,
   "criteria": "3h+ · ≤475 000 € (velaton)",
   "listings": [
     {
@@ -419,6 +419,34 @@
       "detailAt": "2026-11-30T05:01:25.384Z"
     },
     {
+      "source": "etuovi",
+      "id": "2784876",
+      "url": "https://www.etuovi.com/kohde/629009",
+      "rooms": 3,
+      "size": 66.5,
+      "price": 389000,
+      "address": "Itälahdenkatu 6 A, Lauttasaari Helsinki",
+      "district": "Lauttasaari",
+      "title": "3h, k, kph, s, lasitettu parveke (YJ 3h + k + s + parv) — Itälahdenkatu 6 A",
+      "text": "3h, k, kph, s, lasitettu parveke (YJ 3h + k + s + parv) Itälahdenkatu 6 A Lauttasaari Helsinki",
+      "image": null,
+      "published": "2026-11-30T15:10:10.239+02:00",
+      "yearBuilt": 1988,
+      "floor": 2,
+      "floorCount": 6,
+      "postalCode": "00210",
+      "balcony": true,
+      "topFloor": false,
+      "key": "itälahdenkatu6a|67",
+      "sources": [
+        {
+          "source": "etuovi",
+          "url": "https://www.etuovi.com/kohde/629009"
+        }
+      ],
+      "detailAt": "2026-11-30T13:15:58.366Z"
+    },
+    {
       "source": "oikotie",
       "id": "24663660",
       "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24663660",
@@ -560,7 +588,7 @@
           "url": "https://www.etuovi.com/kohde/80521224"
         }
       ],
-      "detailAt": "2026-11-30T13:01:22.346Z"
+      "detailAt": "2026-11-30T13:15:57.600Z"
     },
     {
       "source": "oikotie",
