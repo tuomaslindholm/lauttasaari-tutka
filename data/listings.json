@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:15:58.671Z",
+  "updatedAt": "2026-11-30T13:31:11.365Z",
   "count": 28,
   "criteria": "3h+ · ≤475 000 € (velaton)",
   "listings": [
@@ -362,8 +362,8 @@
       "price": 426000,
       "address": "Lauttasaarenmäki 2 G, Helsinki",
       "district": "Lauttasaari",
-      "title": "Etsitkö unelmiesi kotia Lauttasaaresta?\nTämä uudehko kolmio tarjoaa kaiken, mitä voit toivoa! Ensimmäinen asuinkerros, esteettömyys ja hyvä pohjara",
-      "text": "Etsitkö unelmiesi kotia Lauttasaaresta?\nTämä uudehko kolmio tarjoaa kaiken, mitä voit toivoa! Ensimmäinen asuinkerros, esteettömyys ja hyvä pohjara 3h+kt+s (Huom. oma tontti)",
+      "title": "Etsitkö unelmiesi kotia Lauttasaaresta?\n\nTämä uudehko kolmio tarjoaa kaiken, mitä voit toivoa!\nEnsimmäinen asuinkerros, esteettömyys ja hyvä pohjar",
+      "text": "Etsitkö unelmiesi kotia Lauttasaaresta?\n\nTämä uudehko kolmio tarjoaa kaiken, mitä voit toivoa!\nEnsimmäinen asuinkerros, esteettömyys ja hyvä pohjar 3h+kt+s (Huom. oma tontti)",
       "image": null,
       "published": "2026-01-15T09:40:20Z",
       "yearBuilt": 2020,
@@ -419,18 +419,18 @@
       "detailAt": "2026-11-30T05:01:25.384Z"
     },
     {
-      "source": "etuovi",
-      "id": "2784876",
-      "url": "https://www.etuovi.com/kohde/629009",
+      "source": "oikotie",
+      "id": "24802973",
+      "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24802973",
       "rooms": 3,
       "size": 66.5,
       "price": 389000,
-      "address": "Itälahdenkatu 6 A, Lauttasaari Helsinki",
+      "address": "Itälahdenkatu 6 A, Helsinki",
       "district": "Lauttasaari",
-      "title": "3h, k, kph, s, lasitettu parveke (YJ 3h + k + s + parv) — Itälahdenkatu 6 A",
-      "text": "3h, k, kph, s, lasitettu parveke (YJ 3h + k + s + parv) Itälahdenkatu 6 A Lauttasaari Helsinki",
+      "title": "Merellinen Vattuniemi kutsuu viihtymään.\n\nErinomaisella paikalla meren välittömässä läheisyydessä sijaitseva ihastuttava kolmio tarjoaa toimivan ja",
+      "text": "Merellinen Vattuniemi kutsuu viihtymään.\n\nErinomaisella paikalla meren välittömässä läheisyydessä sijaitseva ihastuttava kolmio tarjoaa toimivan ja 3h, k, kph, s, lasitettu parveke (YJ 3h+k+s+parv)",
       "image": null,
-      "published": "2026-11-30T15:10:10.239+02:00",
+      "published": "2026-11-30T13:27:12Z",
       "yearBuilt": 1988,
       "floor": 2,
       "floorCount": 6,
@@ -439,6 +439,10 @@
       "topFloor": false,
       "key": "itälahdenkatu6a|67",
       "sources": [
+        {
+          "source": "oikotie",
+          "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24802973"
+        },
         {
           "source": "etuovi",
           "url": "https://www.etuovi.com/kohde/629009"
@@ -588,7 +592,7 @@
           "url": "https://www.etuovi.com/kohde/80521224"
         }
       ],
-      "detailAt": "2026-11-30T13:15:57.600Z"
+      "detailAt": "2026-11-30T13:31:11.358Z"
     },
     {
       "source": "oikotie",
