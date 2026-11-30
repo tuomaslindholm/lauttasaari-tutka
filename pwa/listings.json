@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T22:45:56.579Z",
-  "count": 28,
+  "updatedAt": "2026-11-30T23:01:23.245Z",
+  "count": 27,
   "criteria": "3h+ · ≤475 000 € (velaton)",
   "listings": [
     {
@@ -207,35 +207,7 @@
           "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24711797"
         }
       ],
-      "detailAt": "2026-11-30T10:46:02.752Z"
-    },
-    {
-      "source": "oikotie",
-      "id": "24520513",
-      "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24520513",
-      "rooms": 3,
-      "size": 57,
-      "price": 398000,
-      "address": "Koillisväylä 15 A, Helsinki",
-      "district": "Lauttasaari",
-      "title": "Ihastuttava tehokolmio Kotkavuoren upeissa maisemissa!",
-      "text": "Ihastuttava tehokolmio Kotkavuoren upeissa maisemissa! 3h+kt+kph+khh+las.parv.",
-      "image": null,
-      "published": "2026-05-29T20:02:07Z",
-      "yearBuilt": 1972,
-      "floor": 1,
-      "floorCount": 3,
-      "postalCode": "00200",
-      "balcony": true,
-      "topFloor": false,
-      "key": "koillisväylä15a|57",
-      "sources": [
-        {
-          "source": "oikotie",
-          "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24520513"
-        }
-      ],
-      "detailAt": "2026-11-30T21:46:02.756Z"
+      "detailAt": "2026-11-30T23:01:22.792Z"
     },
     {
       "source": "oikotie",
@@ -592,7 +564,7 @@
           "url": "https://www.etuovi.com/kohde/80521224"
         }
       ],
-      "detailAt": "2026-11-30T22:45:56.573Z"
+      "detailAt": "2026-11-30T23:01:23.240Z"
     },
     {
       "source": "oikotie",
