@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T07:16:03.929Z",
-  "count": 27,
+  "updatedAt": "2026-12-01T07:31:06.488Z",
+  "count": 26,
   "criteria": "3h+ · ≤475 000 € (velaton)",
   "listings": [
     {
@@ -565,7 +565,7 @@
           "url": "https://www.etuovi.com/kohde/80521224"
         }
       ],
-      "detailAt": "2026-12-01T07:16:03.925Z"
+      "detailAt": "2026-12-01T07:31:06.482Z"
     },
     {
       "source": "oikotie",
@@ -655,34 +655,6 @@
       ],
       "availableFrom": "2028-05-31",
       "detailAt": "2026-11-30T21:45:59.380Z"
-    },
-    {
-      "source": "oikotie",
-      "id": "24608057",
-      "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24608057",
-      "rooms": 3,
-      "size": 51,
-      "price": 393000,
-      "address": "Taivaanvuohentie 9, Helsinki",
-      "district": "Lauttasaari",
-      "title": "Valoisa ja tyylikäs kolmio Lauttasaaressa",
-      "text": "Valoisa ja tyylikäs kolmio Lauttasaaressa 3h+avok+kph",
-      "image": null,
-      "published": "2026-07-24T11:16:08Z",
-      "yearBuilt": 1954,
-      "floor": 2,
-      "floorCount": 4,
-      "postalCode": "00200",
-      "balcony": false,
-      "topFloor": false,
-      "key": "taivaanvuohentie9|51",
-      "sources": [
-        {
-          "source": "oikotie",
-          "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24608057"
-        }
-      ],
-      "detailAt": "2026-12-01T05:15:59.209Z"
     },
     {
       "source": "oikotie",
