@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T17:01:24.952Z",
+  "updatedAt": "2026-12-01T17:16:05.096Z",
   "count": 26,
   "criteria": "3h+ · ≤475 000 € (velaton)",
   "listings": [
@@ -239,6 +239,39 @@
     },
     {
       "source": "oikotie",
+      "id": "24287129",
+      "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24287129",
+      "rooms": 3,
+      "size": 66,
+      "price": 404000,
+      "address": "Lauttasaarenmäki 2 G, Helsinki",
+      "district": "Lauttasaari",
+      "title": "Etsitkö unelmiesi kotia Lauttasaaresta?\n\nTämä uudehko kolmio tarjoaa kaiken, mitä voit toivoa!\nEnsimmäinen asuinkerros, esteettömyys ja hyvä pohjar",
+      "text": "Etsitkö unelmiesi kotia Lauttasaaresta?\n\nTämä uudehko kolmio tarjoaa kaiken, mitä voit toivoa!\nEnsimmäinen asuinkerros, esteettömyys ja hyvä pohjar 3h+kt+s (Huom. oma tontti)",
+      "image": null,
+      "published": "2026-01-15T09:40:20Z",
+      "yearBuilt": 2020,
+      "floor": 1,
+      "floorCount": 8,
+      "postalCode": "00200",
+      "balcony": true,
+      "topFloor": false,
+      "key": "lauttasaarenmäki2g|66",
+      "sources": [
+        {
+          "source": "oikotie",
+          "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24287129"
+        },
+        {
+          "source": "etuovi",
+          "url": "https://www.etuovi.com/kohde/612024"
+        }
+      ],
+      "availableFrom": "heti",
+      "detailAt": "2026-12-01T17:16:03.524Z"
+    },
+    {
+      "source": "oikotie",
       "id": "24679652",
       "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24679652",
       "rooms": 3,
@@ -323,40 +356,7 @@
           "url": "https://www.etuovi.com/kohde/80508480"
         }
       ],
-      "detailAt": "2026-12-01T05:15:59.656Z"
-    },
-    {
-      "source": "oikotie",
-      "id": "24287129",
-      "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24287129",
-      "rooms": 3,
-      "size": 66,
-      "price": 426000,
-      "address": "Lauttasaarenmäki 2 G, Helsinki",
-      "district": "Lauttasaari",
-      "title": "Etsitkö unelmiesi kotia Lauttasaaresta?\n\nTämä uudehko kolmio tarjoaa kaiken, mitä voit toivoa!\nEnsimmäinen asuinkerros, esteettömyys ja hyvä pohjar",
-      "text": "Etsitkö unelmiesi kotia Lauttasaaresta?\n\nTämä uudehko kolmio tarjoaa kaiken, mitä voit toivoa!\nEnsimmäinen asuinkerros, esteettömyys ja hyvä pohjar 3h+kt+s (Huom. oma tontti)",
-      "image": null,
-      "published": "2026-01-15T09:40:20Z",
-      "yearBuilt": 2020,
-      "floor": 1,
-      "floorCount": 8,
-      "postalCode": "00200",
-      "balcony": true,
-      "topFloor": false,
-      "key": "lauttasaarenmäki2g|66",
-      "sources": [
-        {
-          "source": "oikotie",
-          "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24287129"
-        },
-        {
-          "source": "etuovi",
-          "url": "https://www.etuovi.com/kohde/612024"
-        }
-      ],
-      "availableFrom": "heti",
-      "detailAt": "2026-12-01T05:15:58.330Z"
+      "detailAt": "2026-12-01T17:16:04.540Z"
     },
     {
       "source": "oikotie",
@@ -388,7 +388,7 @@
           "url": "https://www.etuovi.com/kohde/80441164"
         }
       ],
-      "detailAt": "2026-12-01T05:16:00.091Z"
+      "detailAt": "2026-12-01T17:16:05.089Z"
     },
     {
       "source": "oikotie",
@@ -565,7 +565,7 @@
           "url": "https://www.etuovi.com/kohde/80521224"
         }
       ],
-      "detailAt": "2026-12-01T17:01:24.862Z"
+      "detailAt": "2026-12-01T17:16:04.050Z"
     },
     {
       "source": "oikotie",
@@ -743,7 +743,7 @@
           "url": "https://www.etuovi.com/kohde/80533268"
         }
       ],
-      "detailAt": "2026-12-01T05:15:57.875Z"
+      "detailAt": "2026-12-01T17:16:02.418Z"
     },
     {
       "source": "oikotie",
@@ -776,7 +776,7 @@
         }
       ],
       "availableFrom": "heti",
-      "detailAt": "2026-12-01T05:15:57.436Z"
+      "detailAt": "2026-12-01T17:16:01.882Z"
     }
   ]
 }
