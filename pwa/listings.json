@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:01:27.895Z",
+  "updatedAt": "2026-12-01T07:16:03.929Z",
   "count": 27,
   "criteria": "3h+ · ≤475 000 € (velaton)",
   "listings": [
@@ -565,7 +565,7 @@
           "url": "https://www.etuovi.com/kohde/80521224"
         }
       ],
-      "detailAt": "2026-12-01T07:01:27.889Z"
+      "detailAt": "2026-12-01T07:16:03.925Z"
     },
     {
       "source": "oikotie",
@@ -680,10 +680,6 @@
         {
           "source": "oikotie",
           "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24608057"
-        },
-        {
-          "source": "etuovi",
-          "url": "https://www.etuovi.com/kohde/ge3429"
         }
       ],
       "detailAt": "2026-12-01T05:15:59.209Z"
