@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T07:31:14.385Z",
+  "updatedAt": "2026-12-02T07:46:08.161Z",
   "count": 26,
   "criteria": "3h+ · ≤475 000 € (velaton)",
   "listings": [
@@ -160,10 +160,10 @@
       "rooms": 3,
       "size": 63,
       "price": 392000,
-      "address": "Vaskiniementie 7 A, Helsinki",
+      "address": "Vaskiniementie 7, Helsinki",
       "district": "Lauttasaari",
-      "title": "Lauttasaarelaisen kodin ikkunoista katse osuu puiden lehvästöön, sillä ensimmäinen kerros on sopivasti koholla maan tasosta.\n\nSisällä vallitsee r",
-      "text": "Lauttasaarelaisen kodin ikkunoista katse osuu puiden lehvästöön, sillä ensimmäinen kerros on sopivasti koholla maan tasosta.\n\nSisällä vallitsee r 3h+k+p",
+      "title": "Lauttasaarelaisen kodin ikkunoista katse osuu puiden lehvästöön, sillä ensimmäinen kerros on sopivasti koholla maan tasosta.\n\nSisällä vallitsee rau",
+      "text": "Lauttasaarelaisen kodin ikkunoista katse osuu puiden lehvästöön, sillä ensimmäinen kerros on sopivasti koholla maan tasosta.\n\nSisällä vallitsee rau 3h+k+p",
       "image": null,
       "published": "2026-10-29T09:56:05Z",
       "yearBuilt": 1963,
@@ -172,14 +172,14 @@
       "postalCode": "00200",
       "balcony": true,
       "topFloor": false,
-      "key": "vaskiniementie7a|63",
+      "key": "vaskiniementie7|63",
       "sources": [
         {
           "source": "oikotie",
           "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24760856"
         }
       ],
-      "detailAt": "2026-12-01T22:01:28.357Z"
+      "detailAt": "2026-12-02T07:46:06.173Z"
     },
     {
       "source": "oikotie",
@@ -268,7 +268,7 @@
         }
       ],
       "availableFrom": "heti",
-      "detailAt": "2026-12-02T07:31:13.877Z"
+      "detailAt": "2026-12-02T07:46:06.664Z"
     },
     {
       "source": "oikotie",
@@ -565,7 +565,7 @@
           "url": "https://www.etuovi.com/kohde/80521224"
         }
       ],
-      "detailAt": "2026-12-02T07:31:14.378Z"
+      "detailAt": "2026-12-02T07:46:07.164Z"
     },
     {
       "source": "oikotie",
