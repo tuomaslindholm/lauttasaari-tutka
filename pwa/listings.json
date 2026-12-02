@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:31:12.758Z",
+  "updatedAt": "2026-12-02T17:46:03.298Z",
   "count": 26,
   "criteria": "3h+ · ≤475 000 € (velaton)",
   "listings": [
@@ -388,7 +388,7 @@
           "url": "https://www.etuovi.com/kohde/80508480"
         }
       ],
-      "detailAt": "2026-12-02T05:31:15.849Z"
+      "detailAt": "2026-12-02T17:46:02.764Z"
     },
     {
       "source": "oikotie",
@@ -420,7 +420,7 @@
           "url": "https://www.etuovi.com/kohde/80441164"
         }
       ],
-      "detailAt": "2026-12-02T05:31:16.333Z"
+      "detailAt": "2026-12-02T17:46:03.288Z"
     },
     {
       "source": "oikotie",
@@ -569,7 +569,7 @@
           "url": "https://www.etuovi.com/kohde/80521224"
         }
       ],
-      "detailAt": "2026-12-02T17:31:12.753Z"
+      "detailAt": "2026-12-02T17:46:01.937Z"
     },
     {
       "source": "oikotie",
@@ -747,7 +747,7 @@
           "url": "https://www.etuovi.com/kohde/80533268"
         }
       ],
-      "detailAt": "2026-12-02T05:31:14.101Z"
+      "detailAt": "2026-12-02T17:46:01.417Z"
     },
     {
       "source": "oikotie",
@@ -780,7 +780,7 @@
         }
       ],
       "availableFrom": "heti",
-      "detailAt": "2026-12-02T05:31:13.607Z"
+      "detailAt": "2026-12-02T17:46:00.909Z"
     }
   ]
 }
