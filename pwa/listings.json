@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T15:01:29.583Z",
-  "count": 25,
+  "updatedAt": "2026-12-02T15:16:11.762Z",
+  "count": 26,
   "criteria": "3h+ · ≤475 000 € (velaton)",
   "listings": [
     {
@@ -30,6 +30,38 @@
         }
       ],
       "detailAt": "2026-12-02T10:16:09.814Z"
+    },
+    {
+      "source": "oikotie",
+      "id": "24807749",
+      "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24807749",
+      "rooms": 3,
+      "size": 54.4,
+      "price": 345000,
+      "address": "Katajaharjuntie 19, Helsinki",
+      "district": "Lauttasaari",
+      "title": "Valoisa ja kodikas kolmio Katajaharjun merellisessä ympäristössä!\n\nTervetuloa viihtymään Lauttasaaren rauhalliseen ja arvostettuun ympäristöön. Täm",
+      "text": "Valoisa ja kodikas kolmio Katajaharjun merellisessä ympäristössä!\n\nTervetuloa viihtymään Lauttasaaren rauhalliseen ja arvostettuun ympäristöön. Täm 3h, kk, kph, las.p",
+      "image": null,
+      "published": "2026-12-02T15:04:51Z",
+      "yearBuilt": 1960,
+      "floor": 1,
+      "floorCount": 4,
+      "postalCode": "00200",
+      "balcony": true,
+      "topFloor": false,
+      "key": "katajaharjuntie19|54",
+      "sources": [
+        {
+          "source": "oikotie",
+          "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24807749"
+        },
+        {
+          "source": "etuovi",
+          "url": "https://www.etuovi.com/kohde/59322806"
+        }
+      ],
+      "detailAt": "2026-12-02T15:16:09.198Z"
     },
     {
       "source": "oikotie",
@@ -537,7 +569,7 @@
           "url": "https://www.etuovi.com/kohde/80521224"
         }
       ],
-      "detailAt": "2026-12-02T15:01:29.579Z"
+      "detailAt": "2026-12-02T15:16:10.731Z"
     },
     {
       "source": "oikotie",
