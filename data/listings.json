@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:01:22.114Z",
+  "updatedAt": "2026-12-04T09:16:03.639Z",
   "count": 26,
   "criteria": "3h+ · ≤475 000 € (velaton)",
   "listings": [
@@ -70,7 +70,7 @@
       "rooms": 3,
       "size": 63,
       "price": 335000,
-      "address": "Lahnaruohontie 2, Helsinki",
+      "address": "Lahnaruohontie 4, Helsinki",
       "district": "Lauttasaari",
       "title": "Merellisessä Lauttasaaressa sijaitsevan kolmion toisesta kerroksesta näkymät avautuvat sekä pihalle että kadulle.\n\nMakuuhuoneet ja erillinen keitti",
       "text": "Merellisessä Lauttasaaressa sijaitsevan kolmion toisesta kerroksesta näkymät avautuvat sekä pihalle että kadulle.\n\nMakuuhuoneet ja erillinen keitti 3h+kk+kph+vh+p ( yj. mukaan 3h+kk+kh+vh+p)",
@@ -82,7 +82,7 @@
       "postalCode": "00200",
       "balcony": true,
       "topFloor": false,
-      "key": "lahnaruohontie2|63",
+      "key": "lahnaruohontie4|63",
       "sources": [
         {
           "source": "oikotie",
@@ -93,7 +93,7 @@
           "url": "https://www.etuovi.com/kohde/21901944"
         }
       ],
-      "detailAt": "2026-12-04T01:46:01.258Z"
+      "detailAt": "2026-12-04T09:16:01.190Z"
     },
     {
       "source": "oikotie",
@@ -154,7 +154,7 @@
           "url": "https://www.etuovi.com/kohde/80551852"
         }
       ],
-      "detailAt": "2026-12-03T21:01:28.784Z"
+      "detailAt": "2026-12-04T09:16:02.592Z"
     },
     {
       "source": "oikotie",
@@ -569,7 +569,7 @@
           "url": "https://www.etuovi.com/kohde/80521224"
         }
       ],
-      "detailAt": "2026-12-04T09:01:22.110Z"
+      "detailAt": "2026-12-04T09:16:03.631Z"
     },
     {
       "source": "oikotie",
